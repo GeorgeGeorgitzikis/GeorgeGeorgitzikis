@@ -1,4 +1,4 @@
-# Hi, I'm Georgios Georgitzikis 👋
+# Hi, I'm Georgios Georgitzikis 
 
 **Hardware & Embedded Systems Engineer | FPGA & Zynq SoC Design | Edge AI**  
 Final-year Integrated Master's Candidate in Electrical & Computer Engineering at **Democritus University of Thrace (DUTH)** — Electronics & Systems Major (**GPA: 8.08 / 10 | Top 8% in Department**).
