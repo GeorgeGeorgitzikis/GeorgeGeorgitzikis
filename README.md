@@ -8,7 +8,7 @@ Final-year Integrated Master's Candidate in Electrical & Computer Engineering at
 ---
 
 ### Master's Thesis (Work in Progress)
-* **[Quantum-Circuit-Emulation-Processor](https://github.com/GeorgeGeorgitzikis/Quantum-Circuit-Emulation-Processor)** — Specialized FPGA-based processor architecture for fast, memory-efficient classical emulation of quantum circuits, exploring sparsity-aware execution and adaptive fixed-point quantization.
+* **Quantum Circuit Emulation Processor** — Designing a specialized FPGA-based processor architecture for fast, memory-efficient classical emulation of quantum circuits, exploring sparsity-aware execution and quantization.
 
 ---
 
@@ -32,4 +32,4 @@ Final-year Integrated Master's Candidate in Electrical & Computer Engineering at
 ### Technical Skills
 * **Hardware / RTL / EDA:** SystemVerilog, VHDL, Xilinx Vivado, ModelSim, AXI4 / AXI-Stream / AXI DMA, LTspice, PSpice, Multisim, gem5
 * **Embedded & Edge AI:** Xilinx Zynq-7020, Embedded Linux, NVIDIA Jetson Nano, Raspberry Pi, TensorRT, ONNX Runtime, YOLOv8, IAR Embedded Workbench
-* **Languages & Tools:** C, C++, Python, MATLAB, Git, Linux, Ansys, FreeFlyer
+* **Programming & Tools:** Python, MATLAB, C, Git, Linux, Ansys, FreeFlyer
